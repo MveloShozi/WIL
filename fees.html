@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculate Fees | Empowering the Nation</title>
+  <style>
+    body { background-color: #d5f5d3; font-family: Arial, sans-serif; margin: 0; }
+    header, footer { background-color: #2E7D32; color: white; text-align: center; padding: 20px; }
+    header img { width: 90px; margin-bottom: 10px; }
+    main { max-width: 600px; margin: 0 auto; padding: 20px; text-align: center; }
+    form { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+    input, select, button { margin: 10px 0; padding: 10px; width: 100%; border: 1px solid #ccc; border-radius: 5px; }
+    button { background-color: #0D47A1; color: white; cursor: pointer; }
+    button:hover { background-color: #FF8F00; }
+    .result { margin-top: 15px; font-weight: bold; }
+    a.button { background-color: #0D47A1; color: white; padding: 10px 16px; border-radius: 6px; text-decoration: none; display: inline-block; margin-top: 20px; }
+    a.button:hover { background-color: #FF8F00; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="assets/images/logo.png" alt="Logo">
+    <h1>Fee Calculator</h1>
+  </header>
+
+  <main>
+    <form id="feeForm">
+      <label for="course">Select Course:</label>
+      <select id="course">
+        <option value="6month">Six-Month Course (R1500)</option>
+        <option value="6week">Six-Week Course (R750)</option>
+      </select>
+      <label for="students">Number of Students:</label>
+      <input type="number" id="students" min="1" value="1">
+      <button type="button" onclick="calculateFees()">Calculate</button>
+      <div class="result" id="result"></div>
+    </form>
+    <a href="index.html" class="button">← Back to Home</a>
+  </main>
+
+  <footer>© 2025 Empowering the Nation</footer>
+
+  <script>
+    function calculateFees() {
+      const course = document.getElementById("course").value;
+      const students = parseInt(document.getElementById("students").value);
+      const fee = course === "6month" ? 1500 : 750;
+      const total = fee * students;
+      document.getElementById("result").innerText = "Total Fees: R" + total.toFixed(2);
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Empowering the Nation</title>
+  <style>
+    body { background-color: #d5f5d3; font-family: Arial, sans-serif; margin: 0; }
+    header, footer { background-color: #2E7D32; color: white; text-align: center; padding: 20px; }
+    header img { width: 90px; margin-bottom: 10px; }
+    main { max-width: 700px; margin: 0 auto; padding: 20px; }
+    form { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+    input, textarea, button { width: 100%; margin: 10px 0; padding: 10px; border-radius: 5px; border: 1px solid #ccc; }
+    button { background-color: #0D47A1; color: white; cursor: pointer; }
+    button:hover { background-color: #FF8F00; }
+    a.button { background-color: #0D47A1; color: white; padding: 10px 16px; border-radius: 6px; text-decoration: none; display: inline-block; margin-top: 20px; }
+    a.button:hover { background-color: #FF8F00; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="assets/images/logo.png" alt="Logo">
+    <h1>Contact Us</h1>
+  </header>
+
+  <main>
+    <form>
+      <label for="name">Name:</label>
+      <input type="text" id="name" placeholder="Your name">
+      
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Your email">
+      
+      <label for="message">Message:</label>
+      <textarea id="message" rows="4" placeholder="Your message"></textarea>
+      
+      <button type="button" onclick="alert('Thank you for contacting us!')">Send</button>
+    </form>
+    <a href="index.html" class="button">← Back to Home</a>
+  </main>
+
+  <footer>© 2025 Empowering the Nation</footer>
+</body>
+</html>

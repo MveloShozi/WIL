@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Empowering the Nation</title>
+  <style>
+    :root {
+      --brandBlue: #0D47A1;
+      --brandGreen: #2E7D32;
+      --brandAccent: #FF8F00;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #d5f5d3; /* light green background */
+      color: #222;
+    }
+
+    header {
+      background-color: var(--brandGreen);
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    header img {
+      width: 90px;
+      height: auto;
+      display: block;
+      margin: 0 auto 10px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.8rem;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .hero {
+      margin: 20px 0;
+    }
+
+    .hero h2 {
+      color: var(--brandBlue);
+      font-size: 1.6rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1rem;
+      color: #333;
+    }
+
+    .buttons {
+      margin: 30px 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .buttons a {
+      background-color: var(--brandBlue);
+      color: white;
+      text-decoration: none;
+      padding: 12px 18px;
+      font-size: 1rem;
+      border-radius: 6px;
+      transition: 0.3s;
+      display: inline-block;
+    }
+
+    .buttons a:hover {
+      background-color: var(--brandAccent);
+    }
+
+    .summary {
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: left;
+    }
+
+    .summary h3 {
+      color: var(--brandBlue);
+      margin-top: 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 10px;
+      background-color: var(--brandGreen);
+      color: white;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      .buttons {
+        flex-direction: column;
+        align-items: center;
+      }
+      .buttons a {
+        width: 80%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <img src="assets/images/logo.png" alt="Empowering the Nation Logo" />
+    <h1>Welcome to the Empowering the Nation</h1>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Empowering Skills. Empowering Lives.</h2>
+      <p>
+        Empowering the Nation provides practical skills training for domestic workers and gardeners in Johannesburg.
+      </p>
+    </section>
+
+    <section class="buttons">
+      <a href="sixmonth.html">Six-Month Courses</a>
+      <a href="sixweek.html">Six-Week Courses</a>
+      <a href="fees.html">Calculate Fees</a>
+      <a href="contact.html">Contact</a>
+    </section>
+
+    <section class="summary">
+      <h3>Six-Month Courses</h3>
+      <p>First Aid • Sewing • Landscaping • Life Skills</p>
+
+      <h3>Six-Week Courses</h3>
+      <p>Child Minding • Cooking • Garden Maintenance</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Empowering the Nation | info@empoweringthenation.co.za
+  </footer>
+</body>
+</html>
